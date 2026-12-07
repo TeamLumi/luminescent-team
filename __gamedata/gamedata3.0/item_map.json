@@ -1,31 +1,207 @@
 {
-    "c03r0102": [
+    "r208r0101": [
         {
-            "itemId": 13,
+            "itemId": 1,
             "quantity": 1,
-            "label_name": "ev_c03r0102_girl1"
+            "label_name": "ev_r208r0101_oldman2"
         }
     ],
-    "c05r1101": [
+    "r221r0201": [
         {
-            "itemId": 55,
+            "itemId": 241,
             "quantity": 1,
-            "label_name": "ev_c05r1101_judge"
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
         },
         {
-            "itemId": 107,
+            "itemId": 268,
             "quantity": 1,
-            "label_name": "ev_c05r1101_judge"
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
         },
         {
-            "itemId": 449,
+            "itemId": 275,
             "quantity": 1,
-            "label_name": "ev_c05r1101_dahni_meeting"
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
+        }
+    ],
+    "t05r0101": [
+        {
+            "itemId": 93,
+            "quantity": 15,
+            "label_name": "ev_t05r0101_oldwoman1_05"
+        }
+    ],
+    "r215": [
+        {
+            "itemId": 393,
+            "quantity": 1,
+            "label_name": "ev_r215_fighter"
+        }
+    ],
+    "r209": [
+        {
+            "itemId": 1,
+            "quantity": 1,
+            "label_name": "ev_r209_fishing1_yes"
+        }
+    ],
+    "t06pc0101": [
+        {
+            "itemId": 1292,
+            "quantity": 1,
+            "label_name": "ev_t06pc0101_pcwoman1_mewtwo"
+        }
+    ],
+    "t02r0101": [
+        {
+            "itemId": 431,
+            "quantity": 1,
+            "label_name": "common_t02r0101_hyouka_ookido"
+        }
+    ],
+    "r218r0101": [
+        {
+            "itemId": 1,
+            "quantity": 1,
+            "label_name": "ev_r218r0101_fishing_yes"
         },
         {
-            "itemId": 1307,
+            "itemId": 7,
             "quantity": 1,
-            "label_name": "ev_c05r1101_cosplay_pikachu_caught"
+            "label_name": "ev_r218r0101_fishing_yes"
+        }
+    ],
+    "c06gym0101": [
+        {
+            "itemId": 426,
+            "quantity": 1,
+            "label_name": "ev_c06gym0101_leader_item_get"
+        }
+    ],
+    "t01r0201": [
+        {
+            "itemId": 433,
+            "quantity": 1,
+            "label_name": "ev_t01r0201_mama_zukan"
+        },
+        {
+            "itemId": 459,
+            "quantity": 1,
+            "label_name": "common_t01r0201_player"
+        },
+        {
+            "itemId": 450,
+            "quantity": 1,
+            "label_name": "ev_t01r0201_mama_eevee_bicycle"
+        },
+        {
+            "itemId": 126,
+            "quantity": 1,
+            "label_name": "pos_t01r0201_mama_cap"
+        }
+    ],
+    "r209r0101": [
+        {
+            "itemId": 325,
+            "quantity": 1,
+            "label_name": "ev_r209r0101_scientistw:; Script "
+        }
+    ],
+    "c01r0501": [
+        {
+            "itemId": 217,
+            "quantity": 1,
+            "label_name": "ev_c01r0501_woman2"
+        }
+    ],
+    "r212ar0102": [
+        {
+            "itemId": 218,
+            "quantity": 1,
+            "label_name": "ev_r212ar0102_maid1"
+        }
+    ],
+    "c05": [
+        {
+            "itemId": 194,
+            "quantity": 1,
+            "label_name": "pos_c05_judge_10_common"
+        },
+        {
+            "itemId": 1306,
+            "quantity": 1,
+            "label_name": "ev_c05_dj_bandana"
+        }
+    ],
+    "t03r0201": [
+        {
+            "itemId": [
+                {
+                    "itemId": 236,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_pikachu_25"
+                },
+                {
+                    "itemId": 259,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_farfetch_83"
+                },
+                {
+                    "itemId": 258,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_cubone_104"
+                },
+                {
+                    "itemId": 258,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_marowak_105"
+                },
+                {
+                    "itemId": 256,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_chansey_113"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "ev_item_fanatic_give_item"
+        },
+        {
+            "itemId": [
+                {
+                    "itemId": 274,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_ditto_132"
+                },
+                {
+                    "itemId": 226,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_clamperl_366"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "ev_item_fanatic_give_item_two"
+        },
+        {
+            "itemId": [
+                {
+                    "itemId": 274,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_ditto_132"
+                },
+                {
+                    "itemId": 226,
+                    "quantity": 1,
+                    "label_name": "ev_item_fanatic_clamperl_366"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "ev_item_fanatic_give_item_two"
+        }
+    ],
+    "r210a": [
+        {
+            "itemId": 378,
+            "quantity": 1,
+            "label_name": "ev_r210a_woman3"
         }
     ],
     "t05r0201": [
@@ -70,66 +246,70 @@
             "label_name": "ev_t05r0201_megane_03_check"
         }
     ],
-    "t05r0501": [
+    "r225r0101": [
         {
-            "itemId": 422,
+            "itemId": 30,
             "quantity": 1,
-            "label_name": "ev_t05r0501_item_get"
+            "label_name": "ev_r225r0101_workman"
         }
     ],
-    "r217r0201": [
+    "r207": [
         {
-            "itemId": 247,
+            "itemId": 443,
             "quantity": 1,
-            "label_name": "ev_r217r0201_woman1"
+            "label_name": "pos_r207_btl_searcher_get"
         },
         {
-            "itemId": 454,
+            "itemId": 443,
             "quantity": 1,
-            "label_name": "ev_r217r0201_woman1_rp"
+            "label_name": "ev_r207_support_give_vs_seeker"
         }
     ],
-    "c02gym0101": [
+    "c06r0101": [
         {
-            "itemId": 418,
+            "itemId": 344,
             "quantity": 1,
-            "label_name": "ev_c02gym0101_leader_item_get"
-        }
-    ],
-    "c05": [
-        {
-            "itemId": 0,
-            "quantity": -462,
-            "label_name": "pos_c05_judge_10_common"
+            "label_name": "ev_c06r0101_protect_hotfix"
         },
         {
-            "itemId": 194,
+            "itemId": 344,
             "quantity": 1,
-            "label_name": "pos_c05_judge_10_common"
-        },
-        {
-            "itemId": 1306,
-            "quantity": 1,
-            "label_name": "ev_c05_dj_bandana"
+            "label_name": "ev_c06r0101_protect_win"
         }
     ],
-    "r204b": [
+    "c04r0401": [
         {
-            "itemId": 405,
+            "itemId": 381,
             "quantity": 1,
-            "label_name": "ev_r204b_woman3"
+            "label_name": "ev_c04r0401_assistantm_common_01"
         }
     ],
-    "t02": [
+    "d21r0101": [
         {
-            "itemId": 431,
+            "itemId": 348,
             "quantity": 1,
-            "label_name": "ev_t02_support_male_54"
-        },
+            "label_name": "ev_d21r0101_mira_script_4"
+        }
+    ],
+    "d16r0103": [
         {
-            "itemId": 431,
+            "itemId": 458,
             "quantity": 1,
-            "label_name": "ev_t02_support_female_54"
+            "label_name": "ev_d16r0103_legend_win"
+        }
+    ],
+    "d27r0101": [
+        {
+            "itemId": 1301,
+            "quantity": 1,
+            "label_name": "ev_d27r0101_common_03"
+        }
+    ],
+    "r214": [
+        {
+            "itemId": 220,
+            "quantity": 1,
+            "label_name": "ev_r214_choiceitem"
         }
     ],
     "c04r0301": [
@@ -239,23 +419,55 @@
             "label_name": "ev_c04r0301_mint_guy_get_mints_serious"
         }
     ],
-    "c08r0701": [
+    "d16": [
         {
-            "itemId": 342,
+            "itemId": 458,
             "quantity": 1,
-            "label_name": "ev_c08r0701_hyperbeam"
+            "label_name": "ev_t06_magma_stone_fix"
         }
     ],
-    "r207": [
+    "c03r0701": [
         {
-            "itemId": 443,
+            "itemId": 225,
             "quantity": 1,
-            "label_name": "pos_r207_btl_searcher_get"
+            "label_name": "ev_c03r0701_steven_magma_stone"
         },
         {
-            "itemId": 443,
+            "itemId": 534,
             "quantity": 1,
-            "label_name": "ev_r207_support_give_vs_seeker"
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        },
+        {
+            "itemId": 534,
+            "quantity": 1,
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        },
+        {
+            "itemId": 535,
+            "quantity": 1,
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        },
+        {
+            "itemId": 534,
+            "quantity": 1,
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        },
+        {
+            "itemId": 535,
+            "quantity": 1,
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        },
+        {
+            "itemId": 532,
+            "quantity": 1,
+            "label_name": "ev_c03r0701_steven_latias_twins"
+        }
+    ],
+    "c06r0201": [
+        {
+            "itemId": 1,
+            "quantity": 1,
+            "label_name": "ev_c06r0201_woman1"
         }
     ],
     "d04r0101": [
@@ -265,26 +477,25 @@
             "label_name": "ev_d04r0101_middleman2"
         }
     ],
-    "c01": [
+    "c11fs0101": [
         {
-            "itemId": 1822,
+            "itemId": 232,
             "quantity": 1,
-            "label_name": "ev_c01_01_looker"
-        },
+            "label_name": "ev_c11fs0101_lady"
+        }
+    ],
+    "r211b": [
         {
-            "itemId": 460,
+            "itemId": 404,
             "quantity": 1,
-            "label_name": "ev_c01_crown1_01_yes"
-        },
+            "label_name": "ev_r211b_man3"
+        }
+    ],
+    "c04r0302": [
         {
-            "itemId": 461,
+            "itemId": 394,
             "quantity": 1,
-            "label_name": "ev_c01_crown2_01_yes"
-        },
-        {
-            "itemId": 462,
-            "quantity": 1,
-            "label_name": "ev_c01_crown3_01_yes"
+            "label_name": "ev_c04r0302_oldwoman1"
         }
     ],
     "c09r0201": [
@@ -294,46 +505,87 @@
             "label_name": "ev_c09r0201_superrod"
         }
     ],
-    "c03r0103": [
+    "c07gym0101": [
         {
-            "itemId": 238,
+            "itemId": 387,
             "quantity": 1,
-            "label_name": "ev_c03r0103_girl1"
+            "label_name": "ev_c07gym0101_leader_item_get"
         }
     ],
-    "c11fs0101": [
+    "c08gym0103": [
         {
-            "itemId": 232,
+            "itemId": 384,
             "quantity": 1,
-            "label_name": "ev_c11fs0101_lady"
+            "label_name": "ev_c08gym0103_leader_item_get"
         }
     ],
-    "r216r0101": [
+    "r216": [
         {
-            "itemId": 340,
+            "itemId": 379,
             "quantity": 1,
-            "label_name": "_MACRO_TALK_KEYWAIT('dialogue_r216r0101', '00_msg_ev_r216r0101_icebeam_strong', 'Oh, hey, you\u2019re a Trainer?\\nThat\u2019s awesome!\\rWoah, you\u2019re strong, too!\\nYou have so many badges!\\rI\u2019ve been trying to hone a powerful\\nIce-type technique, but I can\u2019t do it.\\rI think it would be best used by a\\nTrainer stronger than me.\\rLike you, in fact!\\nI\u2019ll pass this technique on to you.\\rIt\u2019s the Technicial Machine containing\\nthe Ice-type move: Ice Beam!'"
+            "label_name": "ev_r216_darmanitan_casteliacone_yes"
         }
     ],
-    "r210a": [
+    "c05gym0113": [
         {
-            "itemId": 378,
+            "itemId": 357,
             "quantity": 1,
-            "label_name": "ev_r210a_woman3"
+            "label_name": "ev_c05gym0113_leader_item_get"
         }
     ],
-    "r229": [
+    "c05r0901": [
         {
-            "itemId": 92,
+            "itemId": 252,
             "quantity": 1,
-            "label_name": "ev_r229_middleman1"
+            "label_name": "ev_c05r0901_girl2"
         }
     ],
-    "r208": [
+    "d05r0102": [
         {
-            "itemId": 111,
+            "itemId": 77,
+            "quantity": 5,
+            "label_name": "ev_d05r0102_looker_scene"
+        }
+    ],
+    "d07r0105": [
+        {
+            "itemId": 287,
             "quantity": 1,
-            "label_name": "ev_r208_fighter"
+            "label_name": "ev_d07r0105_hiker_dialogue_2_yes"
+        }
+    ],
+    "t04": [
+        {
+            "itemId": 356,
+            "quantity": 1,
+            "label_name": "pos_t04_lucian"
+        },
+        {
+            "itemId": 93,
+            "quantity": 5,
+            "label_name": "ev_t04_lucian_yes"
+        }
+    ],
+    "c05r1101": [
+        {
+            "itemId": 55,
+            "quantity": 1,
+            "label_name": "ev_c05r1101_judge"
+        },
+        {
+            "itemId": 107,
+            "quantity": 1,
+            "label_name": "ev_c05r1101_judge"
+        },
+        {
+            "itemId": 449,
+            "quantity": 1,
+            "label_name": "ev_c05r1101_dahni_meeting"
+        },
+        {
+            "itemId": 1307,
+            "quantity": 1,
+            "label_name": "ev_c05r1101_cosplay_pikachu_caught"
         }
     ],
     "c08": [
@@ -353,78 +605,32 @@
             "label_name": "ev_c08_bigfour3_02"
         }
     ],
-    "c01r0501": [
+    "c04r0101": [
         {
-            "itemId": 217,
+            "itemId": 109,
             "quantity": 1,
-            "label_name": "ev_c01r0501_woman2"
+            "label_name": "ev_c04r0101_middlem"
         }
     ],
-    "r210ar0101": [
+    "r229": [
         {
-            "itemId": 33,
+            "itemId": 92,
             "quantity": 1,
-            "label_name": "ev_r210ar0101_waitressbuyone"
-        },
-        {
-            "itemId": 33,
-            "quantity": 10,
-            "label_name": "ev_r210ar0101_waitressbuyten"
+            "label_name": "ev_r229_middleman1"
         }
     ],
-    "c11": [
+    "c03gym0101": [
         {
-            "itemId": 447,
+            "itemId": 403,
             "quantity": 1,
-            "label_name": "ev_c11_fishing"
+            "label_name": "pos_c03gym0101_leader_item_get"
         }
     ],
-    "c06r0101": [
+    "d05r0114": [
         {
-            "itemId": 344,
+            "itemId": 1,
             "quantity": 1,
-            "label_name": "ev_c06r0101_protect_hotfix"
-        },
-        {
-            "itemId": 344,
-            "quantity": 1,
-            "label_name": "ev_c06r0101_protect_win"
-        }
-    ],
-    "r222r0201": [
-        {
-            "itemId": 6,
-            "quantity": 1,
-            "label_name": "ev_r222r0201_hikaku"
-        }
-    ],
-    "t01r0201": [
-        {
-            "itemId": 433,
-            "quantity": 1,
-            "label_name": "ev_t01r0201_mama_zukan"
-        },
-        {
-            "itemId": 459,
-            "quantity": 1,
-            "label_name": "common_t01r0201_player"
-        },
-        {
-            "itemId": 450,
-            "quantity": 1,
-            "label_name": "ev_t01r0201_mama_eevee_bicycle"
-        },
-        {
-            "itemId": 126,
-            "quantity": 1,
-            "label_name": "pos_t01r0201_mama_cap"
-        }
-    ],
-    "r212ar0101": [
-        {
-            "itemId": 231,
-            "quantity": 1,
-            "label_name": "ev_r212ar0101_grunt_teleport_scene"
+            "label_name": "pos_d05r0114_shaymin_scene"
         }
     ],
     "t01": [
@@ -738,520 +944,41 @@
             "label_name": "ev_t01_kurt_trade_offer_3x1"
         }
     ],
-    "d01r0102": [
+    "d13r0101": [
         {
-            "itemId": 80,
+            "itemId": 219,
             "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
+            "label_name": "ev_d13r0101_shaymin_honey"
         },
         {
-            "itemId": 81,
+            "itemId": 438,
             "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
+            "label_name": "pos_d13r0101_gingam_a_common_03"
         },
         {
-            "itemId": 82,
+            "itemId": 438,
             "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
+            "label_name": "pos_d13r0101_gingam_a_common_03"
         },
         {
-            "itemId": 83,
+            "itemId": 94,
             "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
+            "label_name": "pos_d13r0101_gingam_a_common_03"
         },
         {
-            "itemId": 84,
+            "itemId": 94,
             "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
+            "label_name": "ev_d13r0101_middleman1_buyone"
         },
         {
-            "itemId": 85,
-            "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
-        },
-        {
-            "itemId": 849,
-            "quantity": 1,
-            "label_name": "ev_d01r0102_leader_01_stone"
-        }
-    ],
-    "c03": [
-        {
-            "itemId": 110,
-            "quantity": 1,
-            "label_name": "ev_c03_boy2_oval_stone"
-        },
-        {
-            "itemId": 26,
-            "quantity": 1,
-            "label_name": "ev_c03_workman_b"
-        }
-    ],
-    "d17r0104": [
-        {
-            "itemId": 1,
-            "quantity": 1,
-            "label_name": "ev_d17r0104_item_decide"
-        }
-    ],
-    "c06gym0101": [
-        {
-            "itemId": 426,
-            "quantity": 1,
-            "label_name": "ev_c06gym0101_leader_item_get"
-        }
-    ],
-    "c05r1001": [
-        {
-            "itemId": 382,
-            "quantity": 1,
-            "label_name": "ev_c05r1001_scald"
-        }
-    ],
-    "r221r0201": [
-        {
-            "itemId": 0,
-            "quantity": 1,
-            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
-        }
-    ],
-    "d25r0106": [
-        {
-            "itemId": 467,
-            "quantity": 1,
-            "label_name": "ev_d25r0106_sppoke_01"
-        },
-        {
-            "itemId": 54,
-            "quantity": 1,
-            "label_name": "ev_d25r0102_maid_2"
-        }
-    ],
-    "c01r0201": [
-        {
-            "itemId": [
-                {
-                    "itemId": 2,
-                    "quantity": 1,
-                    "label_name": "ev_c01r0201_kuji_no_4"
-                },
-                {
-                    "itemId": 51,
-                    "quantity": 1,
-                    "label_name": "ev_c01r0201_kuji_no_3"
-                },
-                {
-                    "itemId": 231,
-                    "quantity": 1,
-                    "label_name": "ev_c01r0201_kuji_no_2"
-                },
-                {
-                    "itemId": 29,
-                    "quantity": 1,
-                    "label_name": "ev_c01r0201_kuji_no_1"
-                },
-                {
-                    "itemId": 1,
-                    "quantity": 1,
-                    "label_name": "ev_c01r0201_kuji_no_0"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "ev_c01r0201_kuji_item_get_chk"
-        },
-        {
-            "itemId": 369,
-            "quantity": 1,
-            "label_name": "ev_c01r0201_facade"
-        }
-    ],
-    "c03gym0101": [
-        {
-            "itemId": 403,
-            "quantity": 1,
-            "label_name": "pos_c03gym0101_leader_item_get"
-        }
-    ],
-    "c05r1201": [
-        {
-            "itemId": 371,
-            "quantity": 1,
-            "label_name": "ev_c05r1201_oldwoman_rest"
-        },
-        {
-            "itemId": 455,
-            "quantity": 1,
-            "label_name": "ev_arceus_check_plates"
-        }
-    ],
-    "r217": [
-        {
-            "itemId": 849,
-            "quantity": 1,
-            "label_name": "ev_r217_stone_event"
-        }
-    ],
-    "t03": [
-        {
-            "itemId": 466,
-            "quantity": 1,
-            "label_name": "ev_t03_woman2"
-        }
-    ],
-    "d16r0103": [
-        {
-            "itemId": 458,
-            "quantity": 1,
-            "label_name": "ev_d16r0103_legend_win"
-        }
-    ],
-    "common_scr": [
-        {
-            "itemId": 0,
-            "quantity": 1,
-            "label_name": "ev_turearuki_poke_item_get"
-        }
-    ],
-    "t06pc0101": [
-        {
-            "itemId": 1292,
-            "quantity": 1,
-            "label_name": "ev_t06pc0101_pcwoman1_mewtwo"
-        }
-    ],
-    "c07r0205": [
-        {
-            "itemId": 288,
-            "quantity": 1,
-            "label_name": "ev_c07r0205_bigman1a"
-        },
-        {
-            "itemId": [
-                {
-                    "itemId": 30,
-                    "quantity": 1,
-                    "label_name": "case0_vm_01"
-                },
-                {
-                    "itemId": 31,
-                    "quantity": 1,
-                    "label_name": "case1_vm_01"
-                },
-                {
-                    "itemId": 32,
-                    "quantity": 1,
-                    "label_name": "case2_vm_01"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "common_vm_03"
-        },
-        {
-            "itemId": [
-                {
-                    "itemId": 30,
-                    "quantity": 1,
-                    "label_name": "case0_vm_01"
-                },
-                {
-                    "itemId": 31,
-                    "quantity": 1,
-                    "label_name": "case1_vm_01"
-                },
-                {
-                    "itemId": 32,
-                    "quantity": 1,
-                    "label_name": "case2_vm_01"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "common_vm_03"
-        },
-        {
-            "itemId": [
-                {
-                    "itemId": 30,
-                    "quantity": 1,
-                    "label_name": "case0_vm_01"
-                },
-                {
-                    "itemId": 31,
-                    "quantity": 1,
-                    "label_name": "case1_vm_01"
-                },
-                {
-                    "itemId": 32,
-                    "quantity": 1,
-                    "label_name": "case2_vm_01"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "common_vm_03"
-        },
-        {
-            "itemId": 945,
-            "quantity": 1,
-            "label_name": "ev_c07r0205_bertha"
-        }
-    ],
-    "d11r0101": [
-        {
-            "itemId": 5,
-            "quantity": 1,
-            "label_name": "ev_d11r0101_bigman2_give_berry"
-        }
-    ],
-    "l02r0201": [
-        {
-            "itemId": 42,
-            "quantity": 1,
-            "label_name": "ev_l02r0201_woman2"
-        }
-    ],
-    "d03r0101": [
-        {
-            "itemId": 354,
-            "quantity": 1,
-            "label_name": "pos_d03r0101_seven1_goal"
-        },
-        {
-            "itemId": 85,
-            "quantity": 1,
-            "label_name": "ev_d03r0101_stone_event"
-        }
-    ],
-    "c04r0701": [
-        {
-            "itemId": 1611,
-            "quantity": 1,
-            "label_name": "ev_c04r0701_moon_trade_gift"
-        }
-    ],
-    "t07pc0102": [
-        {
-            "itemId": 1304,
-            "quantity": 1,
-            "label_name": "ev_t07pc0102_nurse"
-        }
-    ],
-    "d05r0114": [
-        {
-            "itemId": 1,
-            "quantity": 1,
-            "label_name": "pos_d05r0114_shaymin_scene"
-        }
-    ],
-    "r216": [
-        {
-            "itemId": 379,
-            "quantity": 1,
-            "label_name": "ev_r216_darmanitan_casteliacone_yes"
-        }
-    ],
-    "c05r0901": [
-        {
-            "itemId": 252,
-            "quantity": 1,
-            "label_name": "ev_c05r0901_girl2"
-        }
-    ],
-    "r217r0101": [
-        {
-            "itemId": 302,
-            "quantity": 1,
-            "label_name": "ev_r217r0101_mount_yes"
-        }
-    ],
-    "l02": [
-        {
-            "itemId": 1310,
-            "quantity": 1,
-            "label_name": "ev_l02_gingam_dir_common_02"
-        },
-        {
-            "itemId": 1310,
-            "quantity": 1,
-            "label_name": "ev_l02_gingam_dir_common_02"
-        },
-        {
-            "itemId": 439,
-            "quantity": 1,
-            "label_name": "ev_l02_gingam_dir_common_02"
-        }
-    ],
-    "c03r0701": [
-        {
-            "itemId": 225,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_magma_stone"
-        },
-        {
-            "itemId": 534,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        },
-        {
-            "itemId": 534,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        },
-        {
-            "itemId": 535,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        },
-        {
-            "itemId": 534,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        },
-        {
-            "itemId": 535,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        },
-        {
-            "itemId": 532,
-            "quantity": 1,
-            "label_name": "ev_c03r0701_steven_latias_twins"
-        }
-    ],
-    "c03r0602": [
-        {
-            "itemId": 3,
-            "quantity": 1,
-            "label_name": "ev_c03r0602_boy2"
-        }
-    ],
-    "c04r0205": [
-        {
-            "itemId": 1278,
-            "quantity": 1,
-            "label_name": "ev_c04r0205_doctor_start"
-        }
-    ],
-    "t05pc0101": [
-        {
-            "itemId": 3,
-            "quantity": 1,
-            "label_name": "ev_t05pc0101_middleman1_02"
-        }
-    ],
-    "c07pc0101": [
-        {
-            "itemId": 235,
-            "quantity": 1,
-            "label_name": "ev_c07pc0101_dragon"
-        }
-    ],
-    "r209": [
-        {
-            "itemId": 1,
-            "quantity": 1,
-            "label_name": "ev_r209_fishing1_yes"
-        }
-    ],
-    "t04r0301": [
-        {
-            "itemId": 0,
-            "quantity": 1,
-            "label_name": "ev_t04r0301_sunglasses_06"
-        },
-        {
-            "itemId": 0,
-            "quantity": 1,
-            "label_name": "ev_t04r0301_sunglasses_08"
-        }
-    ],
-    "c04r0601": [
-        {
-            "itemId": 482,
-            "quantity": 1,
-            "label_name": "ev_c04r0601_oak_lugia_valid"
-        },
-        {
-            "itemId": 483,
-            "quantity": 1,
-            "label_name": "ev_c04r0601_oak_hooh_valid"
-        }
-    ],
-    "c02r0201": [
-        {
-            "itemId": 375,
-            "quantity": 1,
-            "label_name": "ev_c02r0201_woman3"
-        }
-    ],
-    "c06r0601": [
-        {
-            "itemId": 260,
-            "quantity": 1,
-            "label_name": "ev_c06r0601_man3_style"
-        },
-        {
-            "itemId": 261,
-            "quantity": 1,
-            "label_name": "ev_c06r0601_man3_beautiful"
-        },
-        {
-            "itemId": 262,
-            "quantity": 1,
-            "label_name": "ev_c06r0601_man3_cute"
-        },
-        {
-            "itemId": 263,
-            "quantity": 1,
-            "label_name": "ev_c06r0601_man3_clever"
-        },
-        {
-            "itemId": 264,
-            "quantity": 1,
-            "label_name": "ev_c06r0601_man3_strong"
-        }
-    ],
-    "t07": [
-        {
-            "itemId": 1292,
-            "quantity": 1,
-            "label_name": "pos_t07_dragonite"
-        }
-    ],
-    "fld_item": [
-        {
-            "itemId": 1302,
-            "quantity": 1,
-            "label_name": "ev_fld_item_mewtwo_armour"
-        }
-    ],
-    "t04": [
-        {
-            "itemId": 356,
-            "quantity": 1,
-            "label_name": "pos_t04_lucian"
-        },
-        {
-            "itemId": 93,
-            "quantity": 5,
-            "label_name": "ev_t04_lucian_yes"
-        }
-    ],
-    "c07r0701": [
-        {
-            "itemId": 324,
-            "quantity": 1,
-            "label_name": "ev_c07r0701_middleman1_func5"
-        }
-    ],
-    "r201": [
-        {
-            "itemId": 1303,
-            "quantity": 1,
-            "label_name": "ev_r201_common_101"
-        },
-        {
-            "itemId": 17,
+            "itemId": 94,
             "quantity": 10,
-            "label_name": "ev_r201_shopman"
+            "label_name": "ev_d13r0101_middleman1_buyten"
+        },
+        {
+            "itemId": 438,
+            "quantity": 1,
+            "label_name": "ev_d13r0101_item"
         }
     ],
     "d03": [
@@ -1377,42 +1104,327 @@
             "label_name": "ev_r230_route_leader"
         }
     ],
-    "t03r0101": [
+    "r213": [
+        {
+            "itemId": 631,
+            "quantity": 1,
+            "label_name": "ev_r213_morimoto_get"
+        }
+    ],
+    "c01r0201": [
+        {
+            "itemId": [
+                {
+                    "itemId": 2,
+                    "quantity": 1,
+                    "label_name": "ev_c01r0201_kuji_no_4"
+                },
+                {
+                    "itemId": 51,
+                    "quantity": 1,
+                    "label_name": "ev_c01r0201_kuji_no_3"
+                },
+                {
+                    "itemId": 231,
+                    "quantity": 1,
+                    "label_name": "ev_c01r0201_kuji_no_2"
+                },
+                {
+                    "itemId": 29,
+                    "quantity": 1,
+                    "label_name": "ev_c01r0201_kuji_no_1"
+                },
+                {
+                    "itemId": 1,
+                    "quantity": 1,
+                    "label_name": "ev_c01r0201_kuji_no_0"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "ev_c01r0201_kuji_item_get_chk"
+        },
+        {
+            "itemId": 369,
+            "quantity": 1,
+            "label_name": "ev_c01r0201_facade"
+        }
+    ],
+    "c05r1201": [
+        {
+            "itemId": 371,
+            "quantity": 1,
+            "label_name": "ev_c05r1201_oldwoman_rest"
+        },
+        {
+            "itemId": 455,
+            "quantity": 1,
+            "label_name": "ev_arceus_check_plates"
+        }
+    ],
+    "c07pc0101": [
+        {
+            "itemId": 235,
+            "quantity": 1,
+            "label_name": "ev_c07pc0101_dragon"
+        }
+    ],
+    "t03": [
+        {
+            "itemId": 466,
+            "quantity": 1,
+            "label_name": "ev_t03_woman2"
+        }
+    ],
+    "t04r0301": [
+        {
+            "itemId": 2,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 3,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 4,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 6,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 7,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 8,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 9,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 10,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 11,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 13,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 14,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 15,
+            "quantity": 3,
+            "label_name": "ev_t04r0301_sunglasses_06"
+        }
+    ],
+    "l02r0201": [
+        {
+            "itemId": 42,
+            "quantity": 1,
+            "label_name": "ev_l02r0201_woman2"
+        }
+    ],
+    "t05pc0101": [
+        {
+            "itemId": 3,
+            "quantity": 1,
+            "label_name": "ev_t05pc0101_middleman1_02"
+        }
+    ],
+    "t07pc0102": [
+        {
+            "itemId": 1304,
+            "quantity": 1,
+            "label_name": "ev_t07pc0102_nurse"
+        }
+    ],
+    "c11r0101": [
+        {
+            "itemId": 432,
+            "quantity": 1,
+            "label_name": "ev_c11r0101_first_entry"
+        }
+    ],
+    "d24r0105": [
+        {
+            "itemId": 423,
+            "quantity": 1,
+            "label_name": "d24r0105_seven3_menu"
+        }
+    ],
+    "d06r0206": [
+        {
+            "itemId": 93,
+            "quantity": 3,
+            "label_name": "ev_d06r0206_man3"
+        }
+    ],
+    "c03r0103": [
+        {
+            "itemId": 238,
+            "quantity": 1,
+            "label_name": "ev_c03r0103_girl1"
+        }
+    ],
+    "r222": [
+        {
+            "itemId": 383,
+            "quantity": 1,
+            "label_name": "ev_r222_gorggeousm"
+        }
+    ],
+    "c04gym0102": [
+        {
+            "itemId": 413,
+            "quantity": 1,
+            "label_name": "ev_c04gym0102_leader_item_get"
+        }
+    ],
+    "c07": [
+        {
+            "itemId": 390,
+            "quantity": 1,
+            "label_name": "ev_c07_badman2"
+        },
+        {
+            "itemId": 277,
+            "quantity": 1,
+            "label_name": "ev_c07_gorggeousm_iro_01"
+        },
+        {
+            "itemId": 265,
+            "quantity": 1,
+            "label_name": "ev_c07_lovelovew_iro_02"
+        },
+        {
+            "itemId": 276,
+            "quantity": 1,
+            "label_name": "ev_c07_sukanpuu_02"
+        },
+        {
+            "itemId": 1308,
+            "quantity": 1,
+            "label_name": "ev_c07_vita_first_time_reward"
+        }
+    ],
+    "d26r0104": [
         {
             "itemId": 1,
             "quantity": 1,
-            "label_name": "ev_t03r0101_woman1"
+            "label_name": "ev_d26r0104_item_event_ok"
+        }
+    ],
+    "r213r0501": [
+        {
+            "itemId": 419,
+            "quantity": 1,
+            "label_name": "ev_r213r0501_clown"
+        }
+    ],
+    "r208": [
+        {
+            "itemId": 111,
+            "quantity": 1,
+            "label_name": "ev_r208_fighter"
+        }
+    ],
+    "d11r0101": [
+        {
+            "itemId": 5,
+            "quantity": 1,
+            "label_name": "ev_d11r0101_bigman2_give_berry"
+        }
+    ],
+    "t05r0501": [
+        {
+            "itemId": 422,
+            "quantity": 1,
+            "label_name": "ev_t05r0501_item_get"
+        }
+    ],
+    "c11": [
+        {
+            "itemId": 447,
+            "quantity": 1,
+            "label_name": "ev_c11_fishing"
+        }
+    ],
+    "c04": [
+        {
+            "itemId": 428,
+            "quantity": 1,
+            "label_name": "ev_c04_ranger_exp_kit_ugm_give_kit"
         },
         {
-            "itemId": 448,
+            "itemId": 420,
             "quantity": 1,
-            "label_name": "ev_t03r0101_girl1"
-        }
-    ],
-    "t05": [
-        {
-            "itemId": 2,
-            "quantity": 1,
-            "label_name": "ev_t05_pichu_event_valid"
+            "label_name": "common_c04_champion_01"
         },
         {
-            "itemId": 1291,
-            "quantity": 1,
-            "label_name": "ev_t05_gsball_event_yes"
+            "itemId": 1710,
+            "quantity": 10,
+            "label_name": "ev_c04_anahori"
         }
     ],
-    "d16": [
+    "l02r0301": [
         {
-            "itemId": 458,
+            "itemId": 1267,
             "quantity": 1,
-            "label_name": "ev_t06_magma_stone_fix"
+            "label_name": "ev_l02r0301_ueda_sinou_celebration"
+        },
+        {
+            "itemId": 632,
+            "quantity": 1,
+            "label_name": "ev_l02r0301_ueda_sinou_zenkoku_celebration"
+        },
+        {
+            "itemId": 1822,
+            "quantity": 1,
+            "label_name": "ev_sound_creater_ds"
         }
     ],
-    "c05r0501": [
+    "r216r0101": [
         {
-            "itemId": 408,
+            "itemId": 340,
             "quantity": 1,
-            "label_name": "ev_c05_aaron_post_battle"
+            "label_name": "_MACRO_TALK_KEYWAIT('dialogue_r216r0101', '00_msg_ev_r216r0101_icebeam_strong', 'Oh, hey, you\u2019re a Trainer?\\nThat\u2019s awesome!\\rWoah, you\u2019re strong, too!\\nYou have so many badges!\\rI\u2019ve been trying to hone a powerful\\nIce-type technique, but I can\u2019t do it.\\rI think it would be best used by a\\nTrainer stronger than me.\\rLike you, in fact!\\nI\u2019ll pass this technique on to you.\\rIt\u2019s the Technicial Machine containing\\nthe Ice-type move: Ice Beam!'"
+        }
+    ],
+    "c01r0701": [
+        {
+            "itemId": 337,
+            "quantity": 1,
+            "label_name": "ev_c01r0701_trainer_boy_item_get"
+        },
+        {
+            "itemId": 1293,
+            "quantity": 99,
+            "label_name": "ev_c01r0701_jan_item_yes"
+        },
+        {
+            "itemId": 93,
+            "quantity": 15,
+            "label_name": "ev_c01r0701_jan_has_onix"
         }
     ],
     "c04r0801": [
@@ -1572,194 +1584,82 @@
             "label_name": "ev_c04r0801_youngboy_dig"
         }
     ],
-    "c04r0302": [
-        {
-            "itemId": 394,
-            "quantity": 1,
-            "label_name": "ev_c04r0302_oldwoman1"
-        }
-    ],
-    "l02r0301": [
-        {
-            "itemId": 1267,
-            "quantity": 1,
-            "label_name": "ev_l02r0301_ueda_sinou_celebration"
-        },
-        {
-            "itemId": 632,
-            "quantity": 1,
-            "label_name": "ev_l02r0301_ueda_sinou_zenkoku_celebration"
-        },
-        {
-            "itemId": 1822,
-            "quantity": 1,
-            "label_name": "ev_sound_creater_ds"
-        }
-    ],
-    "c04r0401": [
-        {
-            "itemId": 381,
-            "quantity": 1,
-            "label_name": "ev_c04r0401_assistantm_common_01"
-        }
-    ],
-    "c04r0101": [
-        {
-            "itemId": 109,
-            "quantity": 1,
-            "label_name": "ev_c04r0101_middlem"
-        }
-    ],
-    "d05r0102": [
-        {
-            "itemId": 77,
-            "quantity": 5,
-            "label_name": "ev_d05r0102_looker_scene"
-        }
-    ],
-    "d26r0104": [
-        {
-            "itemId": 1,
-            "quantity": 1,
-            "label_name": "ev_d26r0104_item_event_ok"
-        }
-    ],
-    "d24r0105": [
-        {
-            "itemId": 423,
-            "quantity": 1,
-            "label_name": "d24r0105_seven3_menu"
-        }
-    ],
-    "r214": [
-        {
-            "itemId": 220,
-            "quantity": 1,
-            "label_name": "ev_r214_choiceitem"
-        }
-    ],
-    "t05r0101": [
-        {
-            "itemId": 93,
-            "quantity": 15,
-            "label_name": "ev_t05r0101_oldwoman1_05"
-        }
-    ],
-    "t03r0201": [
-        {
-            "itemId": [
-                {
-                    "itemId": 236,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_pikachu_25"
-                },
-                {
-                    "itemId": 259,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_farfetch_83"
-                },
-                {
-                    "itemId": 258,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_cubone_104"
-                },
-                {
-                    "itemId": 258,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_marowak_105"
-                },
-                {
-                    "itemId": 256,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_chansey_113"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "ev_item_fanatic_give_item"
-        },
-        {
-            "itemId": [
-                {
-                    "itemId": 274,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_ditto_132"
-                },
-                {
-                    "itemId": 226,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_clamperl_366"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "ev_item_fanatic_give_item_two"
-        },
-        {
-            "itemId": [
-                {
-                    "itemId": 274,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_ditto_132"
-                },
-                {
-                    "itemId": 226,
-                    "quantity": 1,
-                    "label_name": "ev_item_fanatic_clamperl_366"
-                }
-            ],
-            "quantity": 1,
-            "label_name": "ev_item_fanatic_give_item_two"
-        }
-    ],
-    "c04": [
-        {
-            "itemId": 428,
-            "quantity": 1,
-            "label_name": "ev_c04_ranger_exp_kit_ugm_give_kit"
-        },
-        {
-            "itemId": 420,
-            "quantity": 1,
-            "label_name": "common_c04_champion_01"
-        },
-        {
-            "itemId": 1710,
-            "quantity": 10,
-            "label_name": "ev_c04_anahori"
-        }
-    ],
-    "d06r0206": [
-        {
-            "itemId": 93,
-            "quantity": 3,
-            "label_name": "ev_d06r0206_man3"
-        }
-    ],
-    "c06r0301": [
-        {
-            "itemId": 215,
-            "quantity": 1,
-            "label_name": "ev_c06r0301_minomutti_item_get"
-        }
-    ],
-    "c05gym0113": [
-        {
-            "itemId": 357,
-            "quantity": 1,
-            "label_name": "ev_c05gym0113_leader_item_get"
-        }
-    ],
-    "c11r0101": [
-        {
-            "itemId": 432,
-            "quantity": 1,
-            "label_name": "ev_c11r0101_first_entry"
-        }
-    ],
     "c10": [
         {
             "itemId": 1,
             "quantity": 1,
             "label_name": "pos_c10_shaymin"
+        }
+    ],
+    "c02gym0101": [
+        {
+            "itemId": 418,
+            "quantity": 1,
+            "label_name": "ev_c02gym0101_leader_item_get"
+        }
+    ],
+    "c02r0102": [
+        {
+            "itemId": 375,
+            "quantity": 1,
+            "label_name": "ev_c02r0102_skillswap"
+        }
+    ],
+    "r212ar0101": [
+        {
+            "itemId": 231,
+            "quantity": 1,
+            "label_name": "ev_r212ar0101_grunt_teleport_scene"
+        }
+    ],
+    "r217r0101": [
+        {
+            "itemId": 302,
+            "quantity": 1,
+            "label_name": "ev_r217r0101_mount_yes"
+        }
+    ],
+    "t03r0301": [
+        {
+            "itemId": 367,
+            "quantity": 1,
+            "label_name": "ev_t03r0301_aerialace"
+        }
+    ],
+    "r222r0201": [
+        {
+            "itemId": 6,
+            "quantity": 1,
+            "label_name": "ev_r222r0201_hikaku"
+        }
+    ],
+    "c07r0701": [
+        {
+            "itemId": 324,
+            "quantity": 1,
+            "label_name": "ev_c07r0701_middleman1_func5"
+        }
+    ],
+    "c01": [
+        {
+            "itemId": 1822,
+            "quantity": 1,
+            "label_name": "ev_c01_01_looker"
+        },
+        {
+            "itemId": 460,
+            "quantity": 1,
+            "label_name": "ev_c01_crown1_01_yes"
+        },
+        {
+            "itemId": 461,
+            "quantity": 1,
+            "label_name": "ev_c01_crown2_01_yes"
+        },
+        {
+            "itemId": 462,
+            "quantity": 1,
+            "label_name": "ev_c01_crown3_01_yes"
         }
     ],
     "r209r0105": [
@@ -1779,90 +1679,86 @@
             "label_name": "ev_r209r0105_oldwoman_rp"
         }
     ],
-    "r225r0101": [
+    "c03r0102": [
         {
-            "itemId": 30,
+            "itemId": 13,
             "quantity": 1,
-            "label_name": "ev_r225r0101_workman"
+            "label_name": "ev_c03r0102_girl1"
         }
     ],
-    "r209r0101": [
+    "c04r0601": [
         {
-            "itemId": 325,
+            "itemId": 482,
             "quantity": 1,
-            "label_name": "ev_r209r0101_scientistw:; Script "
-        }
-    ],
-    "c02r0102": [
-        {
-            "itemId": 375,
-            "quantity": 1,
-            "label_name": "ev_c02r0102_skillswap"
-        }
-    ],
-    "d13r0101": [
-        {
-            "itemId": 219,
-            "quantity": 1,
-            "label_name": "ev_d13r0101_shaymin_honey"
+            "label_name": "ev_c04r0601_oak_lugia_valid"
         },
         {
-            "itemId": 438,
+            "itemId": 483,
             "quantity": 1,
-            "label_name": "pos_d13r0101_gingam_a_common_03"
-        },
-        {
-            "itemId": 438,
-            "quantity": 1,
-            "label_name": "pos_d13r0101_gingam_a_common_03"
-        },
-        {
-            "itemId": 94,
-            "quantity": 1,
-            "label_name": "pos_d13r0101_gingam_a_common_03"
-        },
-        {
-            "itemId": 94,
-            "quantity": 1,
-            "label_name": "ev_d13r0101_middleman1_buyone"
-        },
-        {
-            "itemId": 94,
-            "quantity": 10,
-            "label_name": "ev_d13r0101_middleman1_buyten"
-        },
-        {
-            "itemId": 438,
-            "quantity": 1,
-            "label_name": "ev_d13r0101_item"
+            "label_name": "ev_c04r0601_oak_hooh_valid"
         }
     ],
-    "d27r0101": [
+    "d25r0106": [
         {
-            "itemId": 1301,
+            "itemId": 467,
             "quantity": 1,
-            "label_name": "ev_d27r0101_common_03"
+            "label_name": "ev_d25r0106_sppoke_01"
+        },
+        {
+            "itemId": 54,
+            "quantity": 1,
+            "label_name": "ev_d25r0102_maid_2"
         }
     ],
-    "r202": [
+    "d01r0102": [
         {
-            "itemId": 4,
-            "quantity": 30,
-            "label_name": "ev_r202_01_support_battle_over_1"
+            "itemId": 80,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 81,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 82,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 83,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 84,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 85,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
+        },
+        {
+            "itemId": 849,
+            "quantity": 1,
+            "label_name": "ev_d01r0102_leader_01_stone"
         }
     ],
-    "r213": [
+    "c05r0102": [
         {
-            "itemId": 631,
+            "itemId": 253,
             "quantity": 1,
-            "label_name": "ev_r213_morimoto_get"
+            "label_name": "ev_c05r0102_woman3"
         }
     ],
-    "t02r0101": [
+    "c03r0202": [
         {
-            "itemId": 431,
+            "itemId": 14,
             "quantity": 1,
-            "label_name": "common_t02r0101_hyouka_ookido"
+            "label_name": "ev_c03r0202_bigman"
         }
     ],
     "sodateya": [
@@ -1972,11 +1868,101 @@
             "label_name": "ev_sodateya_evtrain_starter_package"
         }
     ],
-    "c08gym0103": [
+    "c03r0602": [
         {
-            "itemId": 384,
+            "itemId": 3,
             "quantity": 1,
-            "label_name": "ev_c08gym0103_leader_item_get"
+            "label_name": "ev_c03r0602_boy2"
+        }
+    ],
+    "c04r0701": [
+        {
+            "itemId": 1611,
+            "quantity": 1,
+            "label_name": "ev_c04r0701_moon_trade_gift"
+        }
+    ],
+    "t05": [
+        {
+            "itemId": 2,
+            "quantity": 1,
+            "label_name": "ev_t05_pichu_event_valid"
+        },
+        {
+            "itemId": 1291,
+            "quantity": 1,
+            "label_name": "ev_t05_gsball_event_yes"
+        }
+    ],
+    "c06r0301": [
+        {
+            "itemId": 215,
+            "quantity": 1,
+            "label_name": "ev_c06r0301_minomutti_item_get"
+        }
+    ],
+    "r217r0201": [
+        {
+            "itemId": 247,
+            "quantity": 1,
+            "label_name": "ev_r217r0201_woman1"
+        },
+        {
+            "itemId": 454,
+            "quantity": 1,
+            "label_name": "ev_r217r0201_woman1_rp"
+        }
+    ],
+    "r201": [
+        {
+            "itemId": 1303,
+            "quantity": 1,
+            "label_name": "ev_r201_common_101"
+        },
+        {
+            "itemId": 17,
+            "quantity": 10,
+            "label_name": "ev_r201_shopman"
+        }
+    ],
+    "t07": [
+        {
+            "itemId": 1292,
+            "quantity": 1,
+            "label_name": "pos_t07_dragonite"
+        }
+    ],
+    "r204b": [
+        {
+            "itemId": 405,
+            "quantity": 1,
+            "label_name": "ev_r204b_woman3"
+        }
+    ],
+    "r217": [
+        {
+            "itemId": 849,
+            "quantity": 1,
+            "label_name": "ev_r217_stone_event"
+        }
+    ],
+    "r210ar0101": [
+        {
+            "itemId": 33,
+            "quantity": 1,
+            "label_name": "ev_r210ar0101_waitressbuyone"
+        },
+        {
+            "itemId": 33,
+            "quantity": 10,
+            "label_name": "ev_r210ar0101_waitressbuyten"
+        }
+    ],
+    "c08r0701": [
+        {
+            "itemId": 342,
+            "quantity": 1,
+            "label_name": "ev_c08r0701_hyperbeam"
         }
     ],
     "d14r0101": [
@@ -1986,51 +1972,37 @@
             "label_name": "pos_d14r0101_mount_itemget"
         }
     ],
-    "r208r0101": [
+    "r202": [
+        {
+            "itemId": 4,
+            "quantity": 30,
+            "label_name": "ev_r202_01_support_battle_over_1"
+        }
+    ],
+    "c02r0201": [
+        {
+            "itemId": 375,
+            "quantity": 1,
+            "label_name": "ev_c02r0201_woman3"
+        }
+    ],
+    "d17r0104": [
         {
             "itemId": 1,
             "quantity": 1,
-            "label_name": "ev_r208r0101_oldman2"
+            "label_name": "ev_d17r0104_item_decide"
         }
     ],
-    "c05r0102": [
+    "c03": [
         {
-            "itemId": 253,
+            "itemId": 110,
             "quantity": 1,
-            "label_name": "ev_c05r0102_woman3"
-        }
-    ],
-    "r215": [
-        {
-            "itemId": 393,
-            "quantity": 1,
-            "label_name": "ev_r215_fighter"
-        }
-    ],
-    "r218r0101": [
-        {
-            "itemId": 1,
-            "quantity": 1,
-            "label_name": "ev_r218r0101_fishing_yes"
+            "label_name": "ev_c03_boy2_oval_stone"
         },
         {
-            "itemId": 7,
+            "itemId": 26,
             "quantity": 1,
-            "label_name": "ev_r218r0101_fishing_yes"
-        }
-    ],
-    "d21r0101": [
-        {
-            "itemId": 348,
-            "quantity": 1,
-            "label_name": "ev_d21r0101_mira_script_4"
-        }
-    ],
-    "c04gym0102": [
-        {
-            "itemId": 413,
-            "quantity": 1,
-            "label_name": "ev_c04gym0102_leader_item_get"
+            "label_name": "ev_c03_workman_b"
         }
     ],
     "c09gym0101": [
@@ -2040,104 +2012,93 @@
             "label_name": "ev_c09gym0101_leader_item_get"
         }
     ],
-    "r222": [
+    "d03r0101": [
         {
-            "itemId": 383,
+            "itemId": 354,
             "quantity": 1,
-            "label_name": "ev_r222_gorggeousm"
-        }
-    ],
-    "r211b": [
-        {
-            "itemId": 404,
-            "quantity": 1,
-            "label_name": "ev_r211b_man3"
-        }
-    ],
-    "d07r0105": [
-        {
-            "itemId": 287,
-            "quantity": 1,
-            "label_name": "ev_d07r0105_hiker_dialogue_2_yes"
-        }
-    ],
-    "d20r0106": [
-        {
-            "itemId": 427,
-            "quantity": 1,
-            "label_name": "ev_d20r0106_story_give_rockclimb"
-        }
-    ],
-    "c03r0202": [
-        {
-            "itemId": 14,
-            "quantity": 1,
-            "label_name": "ev_c03r0202_bigman"
-        }
-    ],
-    "c07gym0101": [
-        {
-            "itemId": 387,
-            "quantity": 1,
-            "label_name": "ev_c07gym0101_leader_item_get"
-        }
-    ],
-    "r212ar0102": [
-        {
-            "itemId": 218,
-            "quantity": 1,
-            "label_name": "ev_r212ar0102_maid1"
-        }
-    ],
-    "t03r0301": [
-        {
-            "itemId": 367,
-            "quantity": 1,
-            "label_name": "ev_t03r0301_aerialace"
-        }
-    ],
-    "c01r0701": [
-        {
-            "itemId": 337,
-            "quantity": 1,
-            "label_name": "ev_c01r0701_trainer_boy_item_get"
+            "label_name": "pos_d03r0101_seven1_goal"
         },
         {
-            "itemId": 1293,
-            "quantity": 99,
-            "label_name": "ev_c01r0701_jan_item_yes"
-        },
-        {
-            "itemId": 93,
-            "quantity": 15,
-            "label_name": "ev_c01r0701_jan_has_onix"
+            "itemId": 85,
+            "quantity": 1,
+            "label_name": "ev_d03r0101_stone_event"
         }
     ],
-    "c07": [
+    "t03r0101": [
         {
-            "itemId": 390,
+            "itemId": 1,
             "quantity": 1,
-            "label_name": "ev_c07_badman2"
+            "label_name": "ev_t03r0101_woman1"
         },
         {
-            "itemId": 277,
+            "itemId": 448,
             "quantity": 1,
-            "label_name": "ev_c07_gorggeousm_iro_01"
+            "label_name": "ev_t03r0101_girl1"
+        }
+    ],
+    "c05r0501": [
+        {
+            "itemId": 408,
+            "quantity": 1,
+            "label_name": "ev_c05_aaron_post_battle"
+        }
+    ],
+    "c04r0205": [
+        {
+            "itemId": 1278,
+            "quantity": 1,
+            "label_name": "ev_c04r0205_doctor_start"
+        }
+    ],
+    "c05r1001": [
+        {
+            "itemId": 382,
+            "quantity": 1,
+            "label_name": "ev_c05r1001_scald"
+        }
+    ],
+    "l02": [
+        {
+            "itemId": 1310,
+            "quantity": 1,
+            "label_name": "ev_l02_gingam_dir_common_02"
         },
         {
-            "itemId": 265,
+            "itemId": 1310,
             "quantity": 1,
-            "label_name": "ev_c07_lovelovew_iro_02"
+            "label_name": "ev_l02_gingam_dir_common_02"
         },
         {
-            "itemId": 276,
+            "itemId": 439,
             "quantity": 1,
-            "label_name": "ev_c07_sukanpuu_02"
+            "label_name": "ev_l02_gingam_dir_common_02"
+        }
+    ],
+    "c06r0601": [
+        {
+            "itemId": 260,
+            "quantity": 1,
+            "label_name": "ev_c06r0601_man3_style"
         },
         {
-            "itemId": 1308,
+            "itemId": 261,
             "quantity": 1,
-            "label_name": "ev_c07_vita_first_time_reward"
+            "label_name": "ev_c06r0601_man3_beautiful"
+        },
+        {
+            "itemId": 262,
+            "quantity": 1,
+            "label_name": "ev_c06r0601_man3_cute"
+        },
+        {
+            "itemId": 263,
+            "quantity": 1,
+            "label_name": "ev_c06r0601_man3_clever"
+        },
+        {
+            "itemId": 264,
+            "quantity": 1,
+            "label_name": "ev_c06r0601_man3_strong"
         }
     ],
     "r213r0301": [
@@ -2152,11 +2113,23 @@
             "label_name": "ev_r213r0301_hiker"
         }
     ],
-    "r213r0501": [
+    "d20r0106": [
         {
-            "itemId": 419,
+            "itemId": 427,
             "quantity": 1,
-            "label_name": "ev_r213r0501_clown"
+            "label_name": "ev_d20r0106_story_give_rockclimb"
+        }
+    ],
+    "t02": [
+        {
+            "itemId": 431,
+            "quantity": 1,
+            "label_name": "ev_t02_support_male_54"
+        },
+        {
+            "itemId": 431,
+            "quantity": 1,
+            "label_name": "ev_t02_support_female_54"
         }
     ],
     "d24r0201": [
@@ -2166,11 +2139,86 @@
             "label_name": "ev_d24r0201_leader_04"
         }
     ],
-    "c06r0201": [
+    "c07r0205": [
         {
-            "itemId": 1,
+            "itemId": 288,
             "quantity": 1,
-            "label_name": "ev_c06r0201_woman1"
+            "label_name": "ev_c07r0205_bigman1a"
+        },
+        {
+            "itemId": [
+                {
+                    "itemId": 30,
+                    "quantity": 1,
+                    "label_name": "case0_vm_01"
+                },
+                {
+                    "itemId": 31,
+                    "quantity": 1,
+                    "label_name": "case1_vm_01"
+                },
+                {
+                    "itemId": 32,
+                    "quantity": 1,
+                    "label_name": "case2_vm_01"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "common_vm_03"
+        },
+        {
+            "itemId": [
+                {
+                    "itemId": 30,
+                    "quantity": 1,
+                    "label_name": "case0_vm_01"
+                },
+                {
+                    "itemId": 31,
+                    "quantity": 1,
+                    "label_name": "case1_vm_01"
+                },
+                {
+                    "itemId": 32,
+                    "quantity": 1,
+                    "label_name": "case2_vm_01"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "common_vm_03"
+        },
+        {
+            "itemId": [
+                {
+                    "itemId": 30,
+                    "quantity": 1,
+                    "label_name": "case0_vm_01"
+                },
+                {
+                    "itemId": 31,
+                    "quantity": 1,
+                    "label_name": "case1_vm_01"
+                },
+                {
+                    "itemId": 32,
+                    "quantity": 1,
+                    "label_name": "case2_vm_01"
+                }
+            ],
+            "quantity": 1,
+            "label_name": "common_vm_03"
+        },
+        {
+            "itemId": 945,
+            "quantity": 1,
+            "label_name": "ev_c07r0205_bertha"
+        }
+    ],
+    "fld_item": [
+        {
+            "itemId": 1302,
+            "quantity": 1,
+            "label_name": "ev_fld_item_mewtwo_armour"
         }
     ]
 }
