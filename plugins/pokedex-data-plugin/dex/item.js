@@ -80,7 +80,6 @@ function getTMImageUrl(moveType="") {
 function getItemPocket(itemNo, mode = GAMEDATA2) {
   if (!itemNo) throw Error(`Bad item name: ${itemNo}`);
   const ModeItemTable = ItemTable[mode];
-  console.log(ModeItemTable.Item[itemNo]);
   return ModeItemTable.Item[itemNo].fld_pocket;
 }
 

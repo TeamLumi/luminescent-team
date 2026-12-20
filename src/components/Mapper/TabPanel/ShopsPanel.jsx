@@ -47,19 +47,21 @@ const ShopsPanel = ({shopItemsList, selectedItem = ""}) => {
             />
           </PokemonAccordion>
         ))}
-        <PokemonAccordion
-          disabled={shopItemsList.heartScale.length === 0}
-          title="Heart Scale Shop Items"
-          id="HeartScaleShopItems"
-          bgColor={"warning.main"}
-          textColor={shopItemsList.heartScale.length !== 0 ? "#F5FBF5" : modeChangeTextColor}
-        >
-          <ShopTable
-            shopItemList={shopItemsList.heartScale}
-            selectedItem={selectedItem}
-            isHeartScale
-          />
-        </PokemonAccordion>
+        {shopItemsList.heartScale.length > 0 && (
+          <PokemonAccordion
+            disabled={shopItemsList.heartScale.length === 0}
+            title="Heart Scale Shop Items"
+            id="HeartScaleShopItems"
+            bgColor={"warning.main"}
+            textColor={shopItemsList.heartScale.length !== 0 ? "#F5FBF5" : modeChangeTextColor}
+          >
+            <ShopTable
+              shopItemList={shopItemsList.heartScale}
+              selectedItem={selectedItem}
+              isHeartScale
+            />
+          </PokemonAccordion>
+        )}
       </Box>
     </Box>
   );

@@ -67,7 +67,7 @@ function getScriptItems(zoneId, mode=GAMEDATA2) {
     console.warn("Invalid zoneCode: ", zoneCode);
     return [];
   }
-  const lookupLength = zoneCode.startsWith("C") || zoneCode.startsWith("T") ? 3 : 4
+  const lookupLength = zoneCode.startsWith("R") || zoneCode.startsWith("W") ? 4 : 3
   const lookup = zoneCode.slice(0, lookupLength).toLowerCase();
   const result = [];
 
