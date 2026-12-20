@@ -64,9 +64,11 @@ function getScriptItems(zoneId, mode=GAMEDATA2) {
   const modeItemMap = ItemMap[mode];
   const zoneCode = getZoneCodeFromCSV(zoneId);
   if (!zoneCode) {
+    console.warn("Invalid zoneCode: ", zoneCode);
     return [];
   }
-  const lookup = zoneCode.slice(0, 3).toLowerCase();
+  const lookupLength = zoneCode.startsWith("R") || zoneCode.startsWith("W") ? 4 : 3
+  const lookup = zoneCode.slice(0, lookupLength).toLowerCase();
   const result = [];
 
   Object.keys(modeItemMap).forEach(key => {
@@ -86,11 +88,11 @@ function getFixedShops(zoneId, mode=GAMEDATA2) {
   if (!zoneCode) {
     return null;
   }
-  const lookup = zoneCode.slice(0, 3).toLowerCase();
+  const lookup = zoneCode.slice(0, zoneCode.toLowerCase().startsWith("r") ? 4 : 3).toLowerCase();
   const groupedData = {};
 
   Object.keys(modeFixedShop).forEach(key => {
-    const prefix = key.slice(0, 3);
+    const prefix = key.slice(0, key.toLowerCase().startsWith("r") ? 4 : 3);
     
     if (!groupedData[prefix]) {
       groupedData[prefix] = {};

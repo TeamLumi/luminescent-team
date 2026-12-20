@@ -25,12 +25,12 @@ import {
 import {
   getFixedShops,
   getItemPrice,
-  getItemString,
   getRegularShopItems,
   getScriptItems,
   getFixedShopsItems,
   getHeartScaleShopItems
 } from '../../utils/dex/item';
+import { getAllItems } from '../../../plugins/pokedex-data-plugin/dex/item';
 import {
   getAllGroundEncounters,
   getTimeOfDayEncounters,
@@ -75,6 +75,8 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
   });
 
   const [selectedPokemon, setSelectedPokemon] = useState(null);
+  const [selectedItem, setSelectedItem] = useState(null);
+  const [itemLocations, setItemLocations] = useState([]);
   const [pokemonName, setPokemonName] = useState('');
 
   const [selectedTrainer, setSelectedTrainer] = useState(null);
@@ -99,12 +101,9 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
     honey: [],
     event: [],
   });
-  const [fieldItemsList, setFieldItems] = useState([]);
-  const [hiddenItemsList, setHiddenItems] = useState([]);
-  const [shopItemsList, setShopItems] = useState([]);
-  const [scriptItemsList, setScriptItems] = useState([]);
-  const [fixedShopList, setFixedShops] = useState([]);
-  const [heartScaleShopList, setHeartScaleShop] = useState([]);
+  const [itemsList, setItemsList] = useState({ field: [], hidden: [], scripted: [] })
+  const [shopItemsList, setShopItems] = useState({mart: [], fixed: [], heartScale: []});
+
 
   const [selectedTab, setSelectedTab] = useState(
     new URLSearchParams(window.location.search).has('trainerId') ? 1 : 0
@@ -114,7 +113,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
     setSelectedTab(newTab);
   };
 
-  // Handle URL query parameters for trainer ID
+  //Handle URL query parameters for trainer ID
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const trainerId = params.get('trainerId');
@@ -200,6 +199,92 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
 
   const handleCloseSettings = () => {
     setShowSettings(false);
+  };
+
+  const getLocationItems = (zoneId) => {
+    const fieldItems = getFieldItemsFromZoneID(zoneId, GAMEDATA3);
+    const hiddenItems = getHiddenItemsFromZoneID(zoneId, GAMEDATA3);
+    const scriptItems = getScriptItems(zoneId, GAMEDATA3);
+    return {
+      field: fieldItems,
+      hidden: hiddenItems,
+      scripted: scriptItems,
+    }
+  };
+
+  const getAllShopItems = (zoneId, mode = GAMEDATA3) => {
+    const martItems = getRegularShopItems(zoneId, mode) ?? [];
+    const fixedShopItems = getFixedShops(zoneId, mode) ?? [];
+    const heartScaleShopItems = getHeartScaleShopItems(zoneId, mode) ?? [];
+    return {
+      mart: martItems,
+      fixed: fixedShopItems,
+      heartScale: heartScaleShopItems
+    }
+  }
+
+  const allItems = React.useMemo(() => getAllItems(GAMEDATA3), []);
+
+  const itemLocationsById = React.useMemo(() => {
+    const locationsByItemId = new Map();
+    const addItem = (itemId, zoneId) => {
+      if (Array.isArray(itemId)) {
+        itemId.forEach((nestedItem) => addItem(nestedItem, zoneId));
+        return;
+      }
+      if (itemId && typeof itemId === "object") {
+        addItem(itemId.itemId ?? itemId.ItemNo, zoneId);
+        return;
+      }
+      if (typeof itemId !== "number") {
+        return;
+      }
+
+      const zones = locationsByItemId.get(itemId) ?? new Set();
+      zones.add(zoneId);
+      locationsByItemId.set(itemId, zones);
+    };
+
+    sortedCoordinates.forEach((location) => {
+      const locationItems = [
+        getFieldItemsFromZoneID(location.zoneId, GAMEDATA3),
+        getHiddenItemsFromZoneID(location.zoneId, GAMEDATA3),
+        getScriptItems(location.zoneId, GAMEDATA3),
+      ];
+      locationItems.forEach((items) => {
+        items.forEach((item) => {
+          addItem(item, location.zoneId);
+        });
+      });
+
+      const martItems = getRegularShopItems(location.zoneId, GAMEDATA3) ?? [];
+      const fixedShops = getFixedShops(location.zoneId, GAMEDATA3) ?? [];
+      const heartScaleItems = getHeartScaleShopItems(location.zoneId, GAMEDATA3) ?? [];
+      martItems.forEach((item) => addItem(item.ItemNo, location.zoneId));
+      fixedShops.forEach((shop) => {
+        shop.items.forEach((shopId) => {
+          getFixedShopsItems(shopId, GAMEDATA3).forEach((itemId) => {
+            addItem(itemId, location.zoneId);
+          });
+        });
+      });
+      heartScaleItems.forEach((item) => {
+        addItem(item.ItemNo, location.zoneId);
+      });
+    });
+
+    return locationsByItemId;
+  }, []);
+
+  const handleItemSelect = (item) => {
+    setSelectedItem(item);
+    if (!item) {
+      setItemLocations([]);
+      return;
+    }
+    const matchingLocations = new Set();
+    itemLocationsById.get(item.id)?.forEach((zoneId) => matchingLocations.add(zoneId));
+    setItemLocations(Array.from(matchingLocations));
   };
 
   const setAllEncounters = (zoneId) => {
@@ -290,23 +375,15 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
       setTrainerList(getTrainersFromZoneId(location.zoneId, GAMEDATA3) || []);
       setEncounterList(setAllEncounters(location.zoneId) || []);
       setSelectedZone(location.name);
-      setFieldItems(getFieldItemsFromZoneID(location.zoneId, GAMEDATA3));
-      setHiddenItems(getHiddenItemsFromZoneID(location.zoneId, GAMEDATA3));
-      setShopItems(getRegularShopItems(location.zoneId, GAMEDATA3));
-      setScriptItems(getScriptItems(location.zoneId, GAMEDATA3));
-      setFixedShops(getFixedShops(location.zoneId, GAMEDATA3));
-      setHeartScaleShop(getHeartScaleShopItems(location.zoneId, GAMEDATA3));
+      setItemsList(getLocationItems(location.zoneId));
+      setShopItems(getAllShopItems(location.zoneId, GAMEDATA3))
     } else {
       setSelectedLocation(null);
       locationId.current = null;
       setTrainerList([]);
       setSelectedZone("");
-      setFieldItems([]);
-      setHiddenItems([]);
-      setShopItems([]);
-      setScriptItems([]);
-      setFixedShops([]);
-      setHeartScaleShop([]);
+      setItemsList({ field: [], hidden: [], scripted: [] });
+      setShopItems({mart: [], fixed: [], heartScale: []})
     }
   };
 
@@ -316,12 +393,8 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
     locationId.current = newZoneId;
     setTrainerList(getTrainersFromZoneId(newZoneId, GAMEDATA3));
     setEncounterList(setAllEncounters(newZoneId) || []);
-    setFieldItems(getFieldItemsFromZoneID(newZoneId, GAMEDATA3));
-    setHiddenItems(getHiddenItemsFromZoneID(newZoneId, GAMEDATA3));
-    setShopItems(getRegularShopItems(newZoneId, GAMEDATA3));
-    setScriptItems(getScriptItems(newZoneId, GAMEDATA3));
-    setFixedShops(getFixedShops(newZoneId, GAMEDATA3));
-    setHeartScaleShop(getHeartScaleShopItems(newZoneId, GAMEDATA3));
+    setItemsList(getLocationItems(zoneId));
+    setShopItems(getAllShopItems(zoneId, GAMEDATA3))
   };
 
   return (
@@ -355,6 +428,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
                 mouseCoords={mouseCoords}
                 selectedLocation={selectedLocation}
                 encounterLocations={encounterLocations}
+                itemLocations={itemLocations}
                 colors={colors}
               />
               <Rect
@@ -379,9 +453,12 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
           selectedTrainer={selectedTrainer}
           setSelectedTrainer={setSelectedTrainer}
           openTrainerModal={openTrainerModal}
+          itemsList={itemsList}
+          shopItemsList={shopItemsList}
           routeId={selectedLocation}
           selectedTab={selectedTab}
           onTabChange={handleTabChange}
+          selectedItem={selectedItem}
         />
       </div>
       <SearchBar
@@ -399,6 +476,9 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
         onTrainerSelect={handleTrainerSelect}
         searchBarTrainer={searchBarTrainer}
         setSearchBarTrainer={setSearchBarTrainer}
+        allItems={allItems}
+        selectedItem={selectedItem}
+        setSelectedItem={handleItemSelect}
       />
       <TrainersModal
         showModal={showTrainerModal}
@@ -406,78 +486,6 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
         pokemonList={pokemonList3}
         selectedTrainer={selectedTrainer}
       />
-      {/* <div>
-        Field Items: 
-        {fieldItemsList && fieldItemsList.map((fieldItem, index) => (
-          <div key={index}>
-            {`${getItemString(fieldItem)}`}
-          </div>
-        ))}
-      </div>
-      <div>
-        Hidden Items: 
-        {hiddenItemsList && hiddenItemsList.map((hiddenItem, index) => (
-          <div key={index}>
-            {`${getItemString(hiddenItem)}`}
-          </div>
-        ))}
-      </div>
-      <div>
-        Scripted Items: 
-        {scriptItemsList && scriptItemsList.map((scriptItem, index) => (
-          <div key={index}>
-            {`${getItemString(scriptItem)}`}
-          </div>
-        ))}
-      </div>
-      <div>
-        Shop Items:
-        {shopItemsList && shopItemsList.map((shopItem, index) => (
-          <div key={index}>
-            {`${getItemString(shopItem.ItemNo)} `}
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Pok%C3%A9mon_Dollar_sign.svg/73px-Pok%C3%A9mon_Dollar_sign.svg.png"
-              height="12px"
-              style={{filter: colorMode === "dark" ? "invert(80%)" : "invert(0%)"}}
-            />
-            {` ${getItemPrice(shopItem.ItemNo)}`}
-            {shopItem.BadgeNum > 0 && (
-              ` (${shopItem.BadgeNum}+ Badges)`
-            )}
-          </div>
-        ))}
-      </div>
-      <div>
-        {fixedShopList && fixedShopList.map((section, index) => (
-          <div key={index}>
-            {`${section.sectionTitle} Items:`}
-            {section.items && section.items.map((shop, itemIndex) => (
-              <div key={itemIndex}>
-                {getFixedShopsItems(shop).map((itemNo, itemNoIndex) => (
-                  <div key={itemNoIndex}>
-                    {`${getItemString(itemNo)} `}
-                    <img
-                      src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Pok%C3%A9mon_Dollar_sign.svg/73px-Pok%C3%A9mon_Dollar_sign.svg.png"
-                      height="12px"
-                      style={{filter: colorMode === "dark" ? "invert(80%)" : "invert(0%)"}}
-                    />
-                    {` ${getItemPrice(itemNo)}`}
-
-                  </div>
-                ))}
-              </div>
-            ))}
-          </div>
-        ))}
-      </div>
-      <div>
-        Heart Scale Shop Items: 
-        {heartScaleShopList && heartScaleShopList.map((heartScaleItem, index) => (
-          <div key={index}>
-            {`${getItemString(heartScaleItem.ItemNo)} Price: ${heartScaleItem.Price} Heart Scale(s)`}
-          </div>
-        ))}
-      </div> */}
       <SettingsModal
         colors={colors}
         setColors={setColors}

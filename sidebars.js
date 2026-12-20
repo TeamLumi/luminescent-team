@@ -54,7 +54,8 @@ const sidebars = {
   'items',
   'pickup',
   'mods',
-  'changelog',
+  'coordinates-mod',
+  'changelog'
   ],
   };
   // But you can create a sidebar manually
