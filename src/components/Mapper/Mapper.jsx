@@ -54,7 +54,7 @@ const canvasDimensions = {
   height: 720
 }
 
-const versionNumber = "Beta 1.2.1";
+const versionNumber = "1.3.0";
 
 export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
   const isBrowser = useIsBrowser();
