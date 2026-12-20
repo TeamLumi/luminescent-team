@@ -9,6 +9,8 @@ import { ImageWithFallback } from '../../common/ImageWithFallback';
 import '../style.css';
 import { PokemonAbility } from '../../Pokedex2/PokemonAbilities';
 import { GAMEDATA3 } from '../../../../__gamedata';
+import { calcHiddenPower, getHiddenPowerNameWithType } from '../../../../plugins/pokedex-data-plugin/dex/moves';
+import { HIDDEN_POWER_NAME } from '../../../../plugins/pokedex-data-plugin/dex/moveConstants';
 
 const responsiveFontSize = { fontSize: { xs: '0.75rem', sm: '0.875rem', md: '1rem' } };
 export const getSmallestResponsiveStyle = (smallest, property, values) => {
@@ -53,7 +55,7 @@ export const TrainerDropdown = ({ trainer, setTrainer, trainerList, smallest }) 
       <Autocomplete
         id="trainer-input"
         options={[defaultTrainer, ...trainerList]}
-        getOptionLabel={(option) => `${option.team_name} (${option.trainerId ?? option.trainer_id})`}
+        getOptionLabel={(option) => option.team_name}
         defaultValue={defaultTrainer}
         value={trainer}
         onChange={(e, value) => setTrainer(value)}
@@ -115,7 +117,7 @@ const MonDetails = ({smallest, pokemon, pokemonInfo}) => {
         height="64px"
       />
       <Typography sx={{ ...responsiveFontSize }}>
-        {`${getPokemonName(pokemon.id, GAMEDATA3)} Lv. ${pokemon.level}`}
+        {`${getPokemonName(pokemon.id)} Lv. ${pokemon.level}`}
       </Typography>
       <Box display={"flex"}>
         <Box
@@ -188,7 +190,14 @@ const MoveList = ({smallest, pokemon}) => {
       }}
     >
       {pokemon.moves.map((move, index) => {
-        const moveInfo = getMoveProperties(move, GAMEDATA3);
+        const moveInfo = getMoveProperties(move);
+        let moveName = moveInfo.name;
+        let moveType = moveInfo.type;
+        if (moveName === HIDDEN_POWER_NAME) {
+          const hiddenPowerInt = calcHiddenPower(pokemon);
+          moveName = getHiddenPowerNameWithType(hiddenPowerInt);
+          moveType = hiddenPowerInt + 1;
+        }
         return (
           <Box
             key={`${move}-${index}`}
@@ -204,8 +213,8 @@ const MoveList = ({smallest, pokemon}) => {
           >
             <PokemonMove
               moveInfo={moveInfo}
-              typeName={moveInfo.name}
-              typeColor={TYPE_COLOR_MAP[moveInfo.type].color}
+              typeName={moveName}
+              typeColor={TYPE_COLOR_MAP[moveType].color}
               fontSize={[".7rem", ".875rem"]}
               smallest={smallest}
               width={"100%"}
@@ -217,7 +226,7 @@ const MoveList = ({smallest, pokemon}) => {
   )
 }
 
-export const Trainers = ({ pokemonList, selectedTrainer, smallest = false }) => {
+export const Trainers = ({ pokemonList, selectedTrainer, smallest = false, modal = false }) => {
   return (
     <div>
       {selectedTrainer && (
@@ -239,7 +248,7 @@ export const Trainers = ({ pokemonList, selectedTrainer, smallest = false }) => 
             marginLeft: {sm: "unset"},
             margin: smallest ? "unset" : "10px",
             maxHeight: smallest ? "528px" : "unset",
-            overflowY: "scroll",
+            overflowY: modal ? "scroll" : "hidden",
             overflowX: "hidden",
           }}
         >

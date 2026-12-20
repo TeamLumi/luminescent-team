@@ -3,7 +3,7 @@
 
 require('dotenv').config();
 
-const BASE_URL = '/luminescent-team-dev/';
+const BASE_URL = '/';
 const {themes} = require('prism-react-renderer');
 const lightCodeTheme = themes.github;
 const darkCodeTheme = themes.dracula;
@@ -83,16 +83,16 @@ const config = {
         sidebarPath: require.resolve('./sidebarsROMHacking.js'),
       },
     ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'docs2',
-        path: 'docs2',
-        routeBasePath: 'docs2',
-        // Add sidebar path if needed.
-        // sidebarPath: require.resolve('./docs2Sidebars.js'),
-      },
-    ],
+    // [
+    //   '@docusaurus/plugin-content-docs',
+    //   {
+    //     id: 'docs2',
+    //     path: 'docs2',
+    //     routeBasePath: 'docs2',
+    //     // Add sidebar path if needed.
+    //     // sidebarPath: require.resolve('./docs2Sidebars.js'),
+    //   },
+    // ],
     [
       '@docusaurus/plugin-client-redirects',
       {
