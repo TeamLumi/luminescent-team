@@ -52,6 +52,7 @@ function getAllItems(mode = GAMEDATA2) {
 }
 
 function is31stBitSet(value) {
+  // Checks if the item is a valid item
   return ((value >>> 31) & 1) === 1;
 }
 

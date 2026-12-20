@@ -96,7 +96,11 @@ const ItemTable = ({ itemList, selectedItem, showQuantity = false, showLocation 
               return (
                 <TableRow
                   key={`${index}-${itemOptionIndex}`}
-                  className={itemName === selectedItem ? highlightColor : ""}
+                  className={
+                    selectedItem?.id === itemId || itemName === selectedItem
+                      ? highlightColor
+                      : ""
+                  }
                 >
                   <TableCell style={{textAlign: "center"}}>
                     <ImageWithFallback

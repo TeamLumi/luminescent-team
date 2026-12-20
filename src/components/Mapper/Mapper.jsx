@@ -25,12 +25,12 @@ import {
 import {
   getFixedShops,
   getItemPrice,
-  getItemString,
   getRegularShopItems,
   getScriptItems,
   getFixedShopsItems,
   getHeartScaleShopItems
 } from '../../utils/dex/item';
+import { getAllItems } from '../../../plugins/pokedex-data-plugin/dex/item';
 import {
   getAllGroundEncounters,
   getTimeOfDayEncounters,
@@ -75,6 +75,8 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
   });
 
   const [selectedPokemon, setSelectedPokemon] = useState(null);
+  const [selectedItem, setSelectedItem] = useState(null);
+  const [itemLocations, setItemLocations] = useState([]);
   const [pokemonName, setPokemonName] = useState('');
 
   const [selectedTrainer, setSelectedTrainer] = useState(null);
@@ -199,7 +201,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
     setShowSettings(false);
   };
 
-  const getAllItems = (zoneId) => {
+  const getLocationItems = (zoneId) => {
     const fieldItems = getFieldItemsFromZoneID(zoneId, GAMEDATA3);
     const hiddenItems = getHiddenItemsFromZoneID(zoneId, GAMEDATA3);
     const scriptItems = getScriptItems(zoneId, GAMEDATA3);
@@ -220,6 +222,70 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
       heartScale: heartScaleShopItems
     }
   }
+
+  const allItems = React.useMemo(() => getAllItems(GAMEDATA3), []);
+
+  const itemLocationsById = React.useMemo(() => {
+    const locationsByItemId = new Map();
+    const addItem = (itemId, zoneId) => {
+      if (Array.isArray(itemId)) {
+        itemId.forEach((nestedItem) => addItem(nestedItem, zoneId));
+        return;
+      }
+      if (itemId && typeof itemId === "object") {
+        addItem(itemId.itemId ?? itemId.ItemNo, zoneId);
+        return;
+      }
+      if (typeof itemId !== "number") {
+        return;
+      }
+
+      const zones = locationsByItemId.get(itemId) ?? new Set();
+      zones.add(zoneId);
+      locationsByItemId.set(itemId, zones);
+    };
+
+    sortedCoordinates.forEach((location) => {
+      const locationItems = [
+        getFieldItemsFromZoneID(location.zoneId, GAMEDATA3),
+        getHiddenItemsFromZoneID(location.zoneId, GAMEDATA3),
+        getScriptItems(location.zoneId, GAMEDATA3),
+      ];
+      locationItems.forEach((items) => {
+        items.forEach((item) => {
+          addItem(item, location.zoneId);
+        });
+      });
+
+      const martItems = getRegularShopItems(location.zoneId, GAMEDATA3) ?? [];
+      const fixedShops = getFixedShops(location.zoneId, GAMEDATA3) ?? [];
+      const heartScaleItems = getHeartScaleShopItems(location.zoneId, GAMEDATA3) ?? [];
+      martItems.forEach((item) => addItem(item.ItemNo, location.zoneId));
+      fixedShops.forEach((shop) => {
+        shop.items.forEach((shopId) => {
+          getFixedShopsItems(shopId, GAMEDATA3).forEach((itemId) => {
+            addItem(itemId, location.zoneId);
+          });
+        });
+      });
+      heartScaleItems.forEach((item) => {
+        addItem(item.ItemNo, location.zoneId);
+      });
+    });
+
+    return locationsByItemId;
+  }, []);
+
+  const handleItemSelect = (item) => {
+    setSelectedItem(item);
+    if (!item) {
+      setItemLocations([]);
+      return;
+    }
+    const matchingLocations = new Set();
+    itemLocationsById.get(item.id)?.forEach((zoneId) => matchingLocations.add(zoneId));
+    setItemLocations(Array.from(matchingLocations));
+  };
 
   const setAllEncounters = (zoneId) => {
     const areaEncounters = getAreaEncounters(zoneId, GAMEDATA3);
@@ -309,7 +375,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
       setTrainerList(getTrainersFromZoneId(location.zoneId, GAMEDATA3) || []);
       setEncounterList(setAllEncounters(location.zoneId) || []);
       setSelectedZone(location.name);
-      setItemsList(getAllItems(location.zoneId));
+      setItemsList(getLocationItems(location.zoneId));
       setShopItems(getAllShopItems(location.zoneId, GAMEDATA3))
     } else {
       setSelectedLocation(null);
@@ -327,7 +393,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
     locationId.current = newZoneId;
     setTrainerList(getTrainersFromZoneId(newZoneId, GAMEDATA3));
     setEncounterList(setAllEncounters(newZoneId) || []);
-    setItemsList(getAllItems(zoneId));
+    setItemsList(getLocationItems(zoneId));
     setShopItems(getAllShopItems(zoneId, GAMEDATA3))
   };
 
@@ -362,6 +428,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
                 mouseCoords={mouseCoords}
                 selectedLocation={selectedLocation}
                 encounterLocations={encounterLocations}
+                itemLocations={itemLocations}
                 colors={colors}
               />
               <Rect
@@ -391,6 +458,7 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
           routeId={selectedLocation}
           selectedTab={selectedTab}
           onTabChange={handleTabChange}
+          selectedItem={selectedItem}
         />
       </div>
       <SearchBar
@@ -408,6 +476,9 @@ export const Mapper = ({ pokemonList3, pokemonList, pokemonListV }) => {
         onTrainerSelect={handleTrainerSelect}
         searchBarTrainer={searchBarTrainer}
         setSearchBarTrainer={setSearchBarTrainer}
+        allItems={allItems}
+        selectedItem={selectedItem}
+        setSelectedItem={handleItemSelect}
       />
       <TrainersModal
         showModal={showTrainerModal}

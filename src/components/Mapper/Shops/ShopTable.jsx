@@ -53,7 +53,6 @@ const ShopTable = ({ shopItemList, selectedItem, isHeartScale = false, isPokeMar
         </TableHead>
         <TableBody>
           {shopItemList.flatMap((item, index) => {
-            console.log(item.ItemNo);
             let itemName = "";
             let itemSource = "";
             const tmInfo = getTMInfoFromItemNo(item.ItemNo, GAMEDATA3)
@@ -68,7 +67,11 @@ const ShopTable = ({ shopItemList, selectedItem, isHeartScale = false, isPokeMar
             return (
               <TableRow
                 key={`${index}`}
-                className={itemName === selectedItem ? highlightColor : ""}
+                className={
+                  selectedItem?.id === item.ItemNo || itemName === selectedItem
+                    ? highlightColor
+                    : ""
+                }
               >
                 <TableCell style={{textAlign: "center"}}>
                 <ImageWithFallback

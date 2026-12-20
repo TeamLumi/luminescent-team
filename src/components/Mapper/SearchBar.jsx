@@ -53,6 +53,7 @@ const PokemonSearchInput = ({
             {...params}
             label="Search Pokémon Location"
             fullWidth
+            size="small"
           />
         )}
       />
@@ -97,6 +98,7 @@ const LocationNameDropdown = ({
             {...params}
             label="Current Location"
             fullWidth
+            size="small"
           />
         )}
       />
@@ -206,6 +208,48 @@ const TrainerSearchInput = ({
             {...params}
             label="Search Trainer"
             fullWidth
+            size="small"
+          />
+        )}
+      />
+    </div>
+  );
+};
+
+const ItemSearchInput = ({ allItems, selectedItem, setSelectedItem }) => {
+  const [searchText, setSearchText] = useState("");
+
+  useEffect(() => {
+    setSearchText(selectedItem?.name ?? "");
+  }, [selectedItem]);
+
+  const handleItemChange = (_, newValue, reason) => {
+    if (reason !== "clear" && newValue) {
+      setSelectedItem(newValue);
+    } else {
+      setSelectedItem(null);
+    }
+  };
+
+  return (
+    <div className="monSearchBar">
+      <Autocomplete
+        id="item-search-input"
+        clearOnBlur={false}
+        blurOnSelect
+        options={allItems}
+        getOptionKey={(option) => option.id}
+        getOptionLabel={(option) => option.name}
+        value={selectedItem}
+        onChange={handleItemChange}
+        inputValue={searchText}
+        onInputChange={(_, newInputValue) => setSearchText(newInputValue)}
+        renderInput={(params) => (
+          <TextField
+            {...params}
+            label="Search Item on Map"
+            fullWidth
+            size="small"
           />
         )}
       />
@@ -237,6 +281,9 @@ export const SearchBar = ({
   onTrainerSelect,
   searchBarTrainer,
   setSearchBarTrainer,
+  allItems,
+  selectedItem,
+  setSelectedItem,
 }) => {
   return (
     <div
@@ -246,6 +293,11 @@ export const SearchBar = ({
         height: `${canvasDimensions.height}px`
       }}
     >
+      <LocationNameDropdown
+        locationName={locationName}
+        setLocationName={setLocationName}
+        setLocationZoneId={setLocationZoneId}
+      />
       <PokemonSearchInput
         allPokemons={pokemonList}
         setDebouncedText={handleDebouncedTextChange}
@@ -258,10 +310,10 @@ export const SearchBar = ({
         value={searchBarTrainer}
         onChange={setSearchBarTrainer}
       />
-      <LocationNameDropdown
-        locationName={locationName}
-        setLocationName={setLocationName}
-        setLocationZoneId={setLocationZoneId}
+      <ItemSearchInput
+        allItems={allItems}
+        selectedItem={selectedItem}
+        setSelectedItem={setSelectedItem}
       />
       <SettingsButton handleShowSettings={handleShowSettings} />
     </div>
