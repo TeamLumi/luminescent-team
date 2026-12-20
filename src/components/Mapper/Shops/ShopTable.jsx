@@ -25,7 +25,7 @@ import {
 import { ImageWithFallback } from '../../common/ImageWithFallback';
 import { getTypeName } from '../../../../plugins/pokedex-data-plugin/dex/types';
 import { GROUP_NAMES } from '../../../../plugins/pokedex-data-plugin/dex/itemConstants';
-import { GAMEDATA3 } from '../../../../__gamedata';
+import { GAMEDATA2 } from '../../../../__gamedata';
 import { getItemPrice } from '../../../utils/dex/item';
 
 const ShopTable = ({ shopItemList, selectedItem, isHeartScale = false, isPokeMart = false }) => {
@@ -55,12 +55,12 @@ const ShopTable = ({ shopItemList, selectedItem, isHeartScale = false, isPokeMar
           {shopItemList.flatMap((item, index) => {
             let itemName = "";
             let itemSource = "";
-            const tmInfo = getTMInfoFromItemNo(item.ItemNo, GAMEDATA3)
+            const tmInfo = getTMInfoFromItemNo(item.ItemNo, GAMEDATA2)
             if (tmInfo) {
               itemName = `TM${tmInfo.tmNo} ${tmInfo.name}`;
-              itemSource = getTMImageUrl(getTypeName(tmInfo.type, GAMEDATA3));
+              itemSource = getTMImageUrl(getTypeName(tmInfo.type, GAMEDATA2));
             } else {
-              itemName = getItemString(item.ItemNo, GAMEDATA3);
+              itemName = getItemString(item.ItemNo, GAMEDATA2);
               itemSource = getItemImageUrl(itemName);
             }
             const itemPrice = getItemPrice(item.ItemNo)

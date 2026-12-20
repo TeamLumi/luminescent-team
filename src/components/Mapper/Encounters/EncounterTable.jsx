@@ -15,7 +15,7 @@ import {
 import "../style.css";
 import { LINK_KEYS } from '../../../utils/dex/encountersConstants';
 import { normalizePokemonName } from '../../../utils/dex/name';
-import { GAMEDATA3 } from '../../../../__gamedata';
+import { GAMEDATA2 } from '../../../../__gamedata';
 
 const EncounterTable = ({ encounterList, pokemon }) => {
   const { colorMode, setColorMode } = useColorMode();
@@ -51,7 +51,7 @@ const EncounterTable = ({ encounterList, pokemon }) => {
                   className={enc.pokemonName === pokemon ? highlightColor : ""}
                 >
                   <TableCell>
-                    <Link to={`/pokedex/${normalizePokemonName(enc.pokemonName, GAMEDATA3)}`}>
+                    <Link to={`/pokedex/${normalizePokemonName(enc.pokemonName, GAMEDATA2)}`}>
                       {enc.pokemonName}
                     </Link>
                   </TableCell>

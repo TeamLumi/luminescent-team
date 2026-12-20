@@ -25,7 +25,7 @@ import {
 import { ImageWithFallback } from '../../common/ImageWithFallback';
 import { getTypeName } from '../../../../plugins/pokedex-data-plugin/dex/types';
 import { GROUP_NAMES } from '../../../../plugins/pokedex-data-plugin/dex/itemConstants';
-import { GAMEDATA3 } from '../../../../__gamedata';
+import { GAMEDATA2 } from '../../../../__gamedata';
 
 const ItemTable = ({ itemList, selectedItem, showQuantity = false, showLocation = false }) => {
   const { colorMode, setColorMode } = useColorMode();
@@ -84,13 +84,13 @@ const ItemTable = ({ itemList, selectedItem, showQuantity = false, showLocation 
 
               let itemName = "";
               let itemSource = "";
-              const itemDescription = getItemInfo(itemId, GAMEDATA3);
-              const tmInfo = getTMInfoFromItemNo(itemId, GAMEDATA3)
+              const itemDescription = getItemInfo(itemId, GAMEDATA2);
+              const tmInfo = getTMInfoFromItemNo(itemId, GAMEDATA2)
               if (tmInfo) {
                 itemName = `TM${tmInfo.tmNo} ${tmInfo.name}`;
-                itemSource = getTMImageUrl(getTypeName(tmInfo.type, GAMEDATA3));
+                itemSource = getTMImageUrl(getTypeName(tmInfo.type, GAMEDATA2));
               } else {
-                itemName = getItemString(itemId, GAMEDATA3);
+                itemName = getItemString(itemId, GAMEDATA2);
                 itemSource = getItemImageUrl(itemName);
               }
               return (
