@@ -3931,6 +3931,158 @@
       "trainer_id": 304
     }
   ],
+  "508": [
+    {
+      "team": [
+        {
+          "ability": "Overgrow",
+          "gender": "FEMALE",
+          "id": 651,
+          "item": "Sitrus Berry",
+          "level": 23,
+          "moves": [
+            42,
+            44,
+            73,
+            205
+          ],
+          "nature": "Impish",
+          "ivatk": 31,
+          "ivdef": 31,
+          "ivhp": 31,
+          "ivspatk": 31,
+          "ivspdef": 31,
+          "ivspeed": 31,
+          "evhp": 0,
+          "evatk": 0,
+          "evdef": 0,
+          "evspatk": 0,
+          "evspdef": 0,
+          "evspeed": 0
+        },
+        {
+          "ability": "Blaze",
+          "gender": "FEMALE",
+          "id": 654,
+          "item": "Life Orb",
+          "level": 24,
+          "moves": [
+            488,
+            60,
+            381,
+            83
+          ],
+          "nature": "Hardy",
+          "ivatk": 31,
+          "ivdef": 31,
+          "ivhp": 31,
+          "ivspatk": 31,
+          "ivspdef": 31,
+          "ivspeed": 31,
+          "evhp": 0,
+          "evatk": 0,
+          "evdef": 0,
+          "evspatk": 0,
+          "evspdef": 0,
+          "evspeed": 0
+        },
+        {
+          "ability": "Torrent",
+          "gender": "FEMALE",
+          "id": 657,
+          "item": "Focus Sash",
+          "level": 23,
+          "moves": [
+            352,
+            98,
+            122,
+            108
+          ],
+          "nature": "Hardy",
+          "ivatk": 31,
+          "ivdef": 31,
+          "ivhp": 31,
+          "ivspatk": 31,
+          "ivspdef": 31,
+          "ivspeed": 31,
+          "evhp": 0,
+          "evatk": 0,
+          "evdef": 0,
+          "evspatk": 0,
+          "evspdef": 0,
+          "evspeed": 0
+        }
+      ],
+      "team_name": "Pok\u00e9mon Ranger Karl (Underground)",
+      "name": "Pok\u00e9mon Ranger Karl",
+      "route": "Underground",
+      "zoneId": 513,
+      "trainerType": "Multi Battle Enemy",
+      "trainer_id": 1082
+    },
+    {
+      "team": [
+        {
+          "ability": "Intimidate",
+          "gender": "FEMALE",
+          "id": 262,
+          "item": "Black Glasses",
+          "level": 25,
+          "moves": [
+            242,
+            36,
+            336,
+            184
+          ],
+          "nature": "Hardy",
+          "ivatk": 31,
+          "ivdef": 31,
+          "ivhp": 31,
+          "ivspatk": 31,
+          "ivspdef": 31,
+          "ivspeed": 31,
+          "evhp": 80,
+          "evatk": 80,
+          "evdef": 0,
+          "evspatk": 0,
+          "evspdef": 0,
+          "evspeed": 80
+        },
+        {
+          "ability": "Stench",
+          "gender": "FEMALE",
+          "id": 434,
+          "item": "Sitrus Berry",
+          "level": 24,
+          "moves": [
+            400,
+            139,
+            10,
+            116
+          ],
+          "nature": "Hardy",
+          "ivatk": 31,
+          "ivdef": 31,
+          "ivhp": 31,
+          "ivspatk": 31,
+          "ivspdef": 31,
+          "ivspeed": 31,
+          "evhp": 80,
+          "evatk": 80,
+          "evdef": 0,
+          "evspatk": 0,
+          "evspdef": 0,
+          "evspeed": 80
+        }
+      ],
+      "team_name": "PI Louis (Underground)",
+      "name": "PI Louis",
+      "route": "Underground",
+      "zoneId": 513,
+      "trainerType": "Multi Battle Enemy",
+      "trainer_id": 1083
+    }
+  ],
   "377": [
     {
       "team": [
@@ -8829,7 +8981,7 @@
           "ivspatk": 25,
           "ivspdef": 25,
           "ivspeed": 25,
-          "evhp": 0,
+          "evhp": 252,
           "evatk": 0,
           "evdef": 252,
           "evspatk": 0,

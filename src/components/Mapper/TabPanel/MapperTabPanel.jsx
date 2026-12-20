@@ -16,9 +16,12 @@ export const MapperTabPanel = ({
   selectedTrainer,
   setSelectedTrainer,
   openTrainerModal,
+  itemsList,
+  shopItemsList,
   routeId,
   selectedTab,
   onTabChange,
+  selectedItem,
 }) => {
   return (
     <PokemonTabPanel tabNames={["Encounters", "Trainers", "Items", "Shops"]} selectedTab={selectedTab} onTabChange={onTabChange}>
@@ -36,8 +39,8 @@ export const MapperTabPanel = ({
         pokemonList={pokemonList}
         openTrainerModal={openTrainerModal}
       />
-      <ItemsPanel />
-      <ShopsPanel />
+      <ItemsPanel itemsList={itemsList} selectedItem={selectedItem} />
+      <ShopsPanel shopItemsList={shopItemsList} selectedItem={selectedItem} />
     </PokemonTabPanel>
   );
 };

@@ -7,6 +7,7 @@ export const Location = ({
   mouseCoords,
   selectedLocation,
   encounterLocations,
+  itemLocations = [],
   colors
 }) => {
   const isSelected = selectedLocation === location.zoneId;
@@ -18,8 +19,9 @@ export const Location = ({
     height: location.height - 2,
   }, mouseCoords);
   const isEncounter = encounterLocations.some(arr => arr[1] === location.zoneId);
+  const isItemLocation = itemLocations.includes(location.zoneId);
 
-  const fill = isSelected || isMouseOver || isEncounter;
+  const fill = isSelected || isMouseOver || isEncounter || isItemLocation;
   const showText = isMouseOver;
 
   function getHoverFillStyle() {
@@ -42,7 +44,7 @@ export const Location = ({
     color = getSelFillStyle();
   } else if (isMouseOver) {
     color = getHoverFillStyle();
-  } else if (isEncounter) {
+  } else if (isEncounter || isItemLocation) {
     color = getEncFillStyle();
   }
 
